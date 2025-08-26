@@ -1,0 +1,109 @@
+EmployeeID,FirstName,LastName,Email,Phone,Address,DateOfBirth,HireDate,Department,Position,BaseSalary,Performance,MonthlySalary,Active
+EMP264,Andrew,Williams,andrew.williams@corporation.net,(714) 782-0816,""209 Garcia Street, City ST 106431"",1992-08-25,2017-05-22,Operations,Consultant,89307.02,2.4,83948.60,true
+EMP242,Anthony,Hernandez,anthony.hernandez@enterprise.com,(281) 188-9074,""7253 White Street, City ST 46926"",1994-08-25,2019-05-10,Operations,Representative,43366.98,2.9,42933.31,true
+EMP122,Christopher,Wilson,christopher.wilson@enterprise.com,(289) 699-5883,""7168 Ramirez Street, City ST 75187"",1971-08-25,2024-08-04,Operations,Analyst,102122.88,2.0,91910.59,true
+EMP154,Christopher,Sanchez,christopher.sanchez@enterprise.com,(724) 467-6651,""4667 Martinez Street, City ST 60914"",1978-08-25,2020-10-15,Legal,Consultant,32726.51,3.3,33708.31,false
+EMP363,Christopher,Hernandez,christopher.hernandez@business.org,(969) 671-8898,""1741 Jones Street, City ST 38652"",2000-08-25,2019-07-01,Legal,Manager,62398.27,3.2,63646.24,true
+EMP844,David,Johnson,david.johnson@company.com,(514) 306-1187,""7135 Ramirez Street, City ST 43649"",1998-08-25,2025-04-16,Procurement,Consultant,95105.51,3.9,103665.01,true
+EMP640,Donald,Moore,donald.moore@business.org,(723) 857-6924,""2079 Lewis Street, City ST 69144"",1969-08-25,2023-04-23,Finance,Consultant,96497.64,1.9,85882.90,true
+EMP321,Dorothy,Rodriguez,dorothy.rodriguez@company.com,(610) 539-7218,""3413 Miller Street, City ST 100780"",1999-08-25,2023-01-03,Marketing,Technician,67372.16,1.9,59961.22,true
+EMP536,Dorothy,Gonzalez,dorothy.gonzalez@company.com,(471) 258-6892,""8645 Brown Street, City ST 88768"",1975-08-25,2016-03-04,Legal,Senior Developer,121869.60,2.7,118213.51,true
+EMP882,Dorothy,Robinson,dorothy.robinson@enterprise.com,(577) 482-9077,""5174 Jackson Street, City ST 57255"",1975-08-25,2017-08-29,Human Resources,Associate,53406.86,2.2,49134.31,true
+EMP480,Elizabeth,Martin,elizabeth.martin@corporation.net,(817) 673-1219,""5211 Brown Street, City ST 31280"",1997-08-25,2021-10-16,Human Resources,Senior Developer,86054.83,1.6,74007.15,true
+EMP434,Emily,White,emily.white@firm.co,(392) 884-7589,""5280 Garcia Street, City ST 76269"",2003-08-25,2023-11-30,Procurement,Specialist,74755.42,2.3,69522.54,false
+EMP621,Helen,Brown,helen.brown@business.org,(715) 872-6733,""1934 Lewis Street, City ST 45468"",1970-08-25,2024-07-16,Human Resources,Senior Developer,123760.35,3.3,127473.16,true
+EMP846,James,White,james.white@firm.co,(357) 412-0680,""9957 Martinez Street, City ST 24825"",1970-08-25,2023-03-01,Information Technology,Consultant,79630.55,2.1,72463.80,true
+EMP435,Jane,White,jane.white@enterprise.com,(217) 230-3719,""4070 Martin Street, City ST 13614"",1970-08-25,2018-04-13,Sales,Junior Developer,51617.29,3.2,52649.64,true
+EMP091,Jessica,Jones,jessica.jones@company.com,(258) 149-8067,""1629 Sanchez Street, City ST 63334"",1975-08-25,2018-03-19,Marketing,Director,103608.08,3.2,105680.24,true
+EMP115,Jessica,Smith,jessica.smith@firm.co,(710) 995-8346,""1064 Jones Street, City ST 50320"",1985-08-25,2020-07-19,Administration,Supervisor,112975.00,1.2,92639.50,true
+EMP331,Jessica,Sanchez,jessica.sanchez@company.com,(312) 951-8637,""2157 Martin Street, City ST 27120"",1989-08-25,2024-01-01,Administration,Director,93356.20,4.5,107359.63,true
+EMP461,John,Martinez,john.martinez@business.org,(286) 972-4337,""1880 Davis Street, City ST 27826"",1984-08-25,2024-02-11,Procurement,Analyst,139030.90,2.4,130689.05,true
+EMP293,Linda,Ramirez,linda.ramirez@corporation.net,(601) 532-2040,""4385 Thompson Street, City ST 85939"",2003-08-25,2019-03-18,Information Technology,Senior Developer,59415.60,2.1,54068.20,true
+EMP332,Linda,Anderson,linda.anderson@corporation.net,(774) 638-4116,""8439 Miller Street, City ST 78713"",1974-08-25,2021-12-08,Human Resources,Consultant,82767.47,3.9,90216.54,true
+EMP277,Lisa,Clark,lisa.clark@firm.co,(725) 873-9349,""9594 Miller Street, City ST 51078"",1976-08-25,2023-11-02,Legal,Specialist,136104.85,3.7,145632.19,false
+EMP535,Lisa,Martin,lisa.martin@enterprise.com,(741) 943-3848,""7312 Smith Street, City ST 28891"",1965-08-25,2016-10-09,Research & Development,Consultant,116972.52,3.5,122821.15,true
+EMP633,Lisa,White,lisa.white@business.org,(421) 862-8215,""9162 Anderson Street, City ST 16494"",1981-08-25,2023-09-09,Information Technology,Supervisor,96947.58,4.0,106642.34,true
+EMP119,Maria,Robinson,maria.robinson@company.com,(846) 403-8621,""8270 Robinson Street, City ST 13311"",1995-08-25,2024-04-02,Quality Assurance,Representative,34778.42,4.1,38604.05,true
+EMP418,Maria,Davis,maria.davis@corporation.net,(954) 661-3733,""7378 Lewis Street, City ST 96597"",1968-08-25,2019-12-22,Research & Development,Assistant,102372.19,3.6,108514.52,true
+EMP460,Maria,Clark,maria.clark@enterprise.com,(702) 986-7714,""7634 Williams Street, City ST 102060"",1968-08-25,2021-03-21,Legal,Coordinator,42696.80,3.6,45258.61,true
+EMP522,Maria,Moore,maria.moore@business.org,(943) 174-8668,""2359 Robinson Street, City ST 74471"",1973-08-25,2015-11-06,Quality Assurance,Supervisor,94299.23,4.0,103729.15,true
+EMP558,Maria,Taylor,maria.taylor@enterprise.com,(254) 296-1072,""5409 Brown Street, City ST 96893"",1979-08-25,2018-07-12,Information Technology,Supervisor,87677.02,3.6,92937.64,true
+EMP597,Maria,Rodriguez,maria.rodriguez@company.com,(985) 688-5565,""9293 Garcia Street, City ST 39457"",1966-08-25,2017-10-05,Human Resources,Manager,74280.01,4.8,87650.41,true
+EMP957,Mark,Robinson,mark.robinson@firm.co,(422) 225-3910,""7032 Hernandez Street, City ST 104939"",2002-08-25,2019-04-28,Information Technology,Representative,103680.42,4.1,115085.27,true
+EMP082,Matthew,Hernandez,matthew.hernandez@corporation.net,(451) 352-3503,""5512 Lee Street, City ST 33643"",1990-08-25,2020-09-25,Human Resources,Assistant,69294.09,3.4,72065.85,false
+EMP617,Matthew,Lewis,matthew.lewis@corporation.net,(837) 721-4456,""8758 Martin Street, City ST 20163"",2003-08-25,2023-08-14,Information Technology,Assistant,45138.73,3.4,46944.28,true
+EMP776,Matthew,Gonzalez,matthew.gonzalez@company.com,(498) 229-1387,""5192 Anderson Street, City ST 26611"",1965-08-25,2019-03-26,Operations,Associate,54742.25,3.9,59669.05,true
+EMP402,Nancy,Thomas,nancy.thomas@company.com,(651) 198-4166,""7453 Clark Street, City ST 108498"",2003-08-25,2022-08-23,Sales,Consultant,63089.64,2.8,61827.85,true
+EMP486,Patricia,Martinez,patricia.martinez@enterprise.com,(880) 211-4327,""7409 Jackson Street, City ST 84959"",1997-08-25,2020-08-31,Quality Assurance,Coordinator,128008.02,1.7,111366.98,true
+EMP607,Paul,Lee,paul.lee@enterprise.com,(751) 166-9504,""2689 Gonzalez Street, City ST 66828"",1964-08-25,2018-02-21,Information Technology,Director,43509.82,2.4,40899.23,true
+EMP735,Paul,Jones,paul.jones@corporation.net,(636) 778-6721,""4385 Martin Street, City ST 81320"",1967-08-25,2016-09-20,Operations,Assistant,91799.67,1.9,81701.71,true
+EMP797,Paul,Sanchez,paul.sanchez@firm.co,(536) 153-6898,""4991 Taylor Street, City ST 70475"",1974-08-25,2021-01-15,Customer Service,Engineer,47875.06,4.0,52662.57,true
+EMP631,Sadib,Wilson,jessica.wilson@enterprise.com,(695) 962-8457,""587 Brown Street, City ST 25971"",1973-08-25,2025-07-03,Quality Assurance,Coordinator,78635.72,3.7,84140.22,true
+EMP220,Sarah,White,sarah.white@firm.co,(934) 797-3897,""368 Thomas Street, City ST 39296"",1967-08-25,2020-04-15,Customer Service,Specialist,78504.32,3.2,80074.41,true
+EMP491,Sarah,Perez,sarah.perez@corporation.net,(818) 770-9709,""6924 White Street, City ST 91820"",1969-08-25,2022-09-21,Legal,Specialist,139928.18,2.0,125935.36,true
+EMP135,Steven,Thomas,steven.thomas@firm.co,(518) 840-6294,""1758 Clark Street, City ST 53409"",1973-08-25,2018-06-19,Procurement,Coordinator,38564.63,4.5,44349.32,false
+EMP637,Steven,Clark,steven.clark@enterprise.com,(705) 705-6338,""3706 Thomas Street, City ST 64467"",1972-08-25,2022-08-14,Administration,Associate,148054.97,3.1,149535.52,true
+EMP965,Steven,Taylor,steven.taylor@corporation.net,(951) 193-5695,""1942 Sanchez Street, City ST 83099"",1978-08-25,2016-10-06,Human Resources,Specialist,143163.59,2.9,141731.95,true
+EMP273,Susan,Wilson,susan.wilson@firm.co,(200) 534-2511,""5696 Brown Street, City ST 37903"",2002-08-25,2024-05-13,Information Technology,Administrator,33071.21,3.3,34063.35,true
+EMP701,Susan,Harris,susan.harris@company.com,(987) 492-9958,""2889 Brown Street, City ST 63650"",2003-08-25,2020-06-08,Legal,Associate,122107.86,3.6,129434.33,true
+EMP936,Susan,Lopez,susan.lopez@company.com,(244) 364-6474,""3409 Jackson Street, City ST 103844"",1981-08-25,2023-11-24,Legal,Associate,37102.35,2.0,33392.12,true
+EMP410,William,Lopez,william.lopez@firm.co,(466) 737-1611,""2685 Davis Street, City ST 62744"",1970-08-25,2016-04-06,Operations,Representative,31453.79,2.7,30510.18,true
+EMP667,William,Williams,william.williams@business.org,(299) 826-3604,""6780 Taylor Street, City ST 106294"",1988-08-25,2018-09-02,Research & Development,Assistant,130987.80,3.7,140156.95,true
+EMP963,William,Moore,william.moore@enterprise.com,(207) 589-3673,""6210 Martin Street, City ST 41907"",1987-08-25,2022-02-04,Administration,Junior Developer,57128.16,1.5,48558.94,true
+EMP896,Emily,Brown,emily.brown@company.com,(663) 804-0619,""8179 Lewis Street, City ST 56262"",1980-08-25,2022-11-01,Marketing,Specialist,74252.31,4.5,85390.16,true
+EMP968,Paul,Hernandez,paul.hernandez@enterprise.com,(593) 859-3931,""846 Johnson Street, City ST 104791"",2000-08-25,2015-12-25,Administration,Manager,125773.20,4.2,140865.98,true
+EMP551,Matthew,Thomas,matthew.thomas@enterprise.com,(485) 551-4764,""4213 Sanchez Street, City ST 97999"",1970-08-25,2022-02-02,Customer Service,Junior Developer,119498.22,2.3,111133.34,true
+EMP052,Daniel,Hernandez,daniel.hernandez@enterprise.com,(232) 217-2757,""9597 Robinson Street, City ST 91920"",1992-08-25,2017-03-19,Sales,Supervisor,50973.09,4.3,57599.59,false
+EMP317,Linda,Williams,linda.williams@corporation.net,(399) 137-1863,""9873 Martinez Street, City ST 37624"",1990-08-25,2016-12-20,Customer Service,Specialist,48506.31,4.3,54812.13,true
+EMP967,Emily,Lee,emily.lee@business.org,(598) 876-3150,""776 Martinez Street, City ST 29123"",1991-08-25,2019-04-23,Finance,Manager,90591.89,3.5,95121.48,true
+EMP227,David,Williams,david.williams@company.com,(593) 279-3666,""6065 Hernandez Street, City ST 53378"",1971-08-25,2018-04-06,Human Resources,Analyst,50097.32,1.5,42582.72,true
+EMP745,Maria,Robinson,maria.robinson@firm.co,(752) 890-7211,""1824 Lopez Street, City ST 25708"",1991-08-25,2022-06-28,Customer Service,Coordinator,138516.24,4.5,159293.68,true
+EMP915,Sarah,Miller,sarah.miller@company.com,(939) 623-9268,""8690 Thompson Street, City ST 92388"",1982-08-25,2017-09-08,Quality Assurance,Specialist,57068.61,2.9,56497.92,true
+EMP596,Elizabeth,Martinez,elizabeth.martinez@corporation.net,(910) 627-3943,""5022 Taylor Street, City ST 31361"",1995-08-25,2019-08-10,Finance,Engineer,59462.42,2.9,58867.80,true
+EMP061,Emily,Robinson,emily.robinson@corporation.net,(575) 401-5111,""3216 Lopez Street, City ST 55451"",1967-08-25,2024-05-15,Marketing,Technician,39453.18,2.1,35902.39,false
+EMP314,Sarah,Rodriguez,sarah.rodriguez@business.org,(267) 222-4587,""8283 Lewis Street, City ST 60092"",1980-08-25,2017-09-11,Sales,Technician,30066.81,2.9,29766.14,true
+EMP290,Susan,Jackson,susan.jackson@company.com,(368) 864-6039,""9848 Davis Street, City ST 45956"",1966-08-25,2025-02-03,Customer Service,Assistant,134981.71,2.4,126882.81,true
+EMP369,Jennifer,Miller,jennifer.miller@business.org,(516) 217-8597,""4247 Martinez Street, City ST 105170"",1999-08-25,2016-12-09,Quality Assurance,Administrator,129961.76,3.1,131261.38,true
+EMP821,Helen,Lewis,helen.lewis@business.org,(419) 220-3714,""8978 Martin Street, City ST 97826"",1967-08-25,2020-07-06,Operations,Senior Developer,56638.74,4.3,64001.78,true
+EMP930,Helen,Ramirez,helen.ramirez@company.com,(790) 813-7139,""9598 Anderson Street, City ST 79459"",2001-08-25,2020-08-05,Customer Service,Administrator,134974.41,1.5,114728.25,true
+EMP316,Matthew,Martin,matthew.martin@enterprise.com,(607) 147-9191,""3437 Smith Street, City ST 44217"",1975-08-25,2018-07-22,Operations,Engineer,96384.15,4.5,110841.77,true
+EMP150,Christopher,Rodriguez,christopher.rodriguez@company.com,(418) 904-9415,""3562 Gonzalez Street, City ST 81882"",1979-08-25,2024-09-23,Administration,Administrator,68140.56,3.6,72228.99,true
+EMP873,William,Smith,william.smith@enterprise.com,(206) 943-6136,""5561 Martin Street, City ST 12675"",1965-08-25,2018-12-31,Information Technology,Manager,122040.68,2.4,114718.24,true
+EMP183,Jennifer,Brown,jennifer.brown@firm.co,(873) 452-5810,""8503 Ramirez Street, City ST 25292"",1999-08-25,2024-01-23,Legal,Manager,126530.44,1.7,110081.48,true
+EMP112,Donald,Martinez,donald.martinez@corporation.net,(973) 346-9856,""4250 Martinez Street, City ST 65158"",1982-08-25,2021-08-17,Sales,Junior Developer,67234.17,4.1,74629.93,true
+EMP258,James,Moore,james.moore@firm.co,(818) 411-9145,""6459 Thompson Street, City ST 44450"",1999-08-25,2016-06-13,Quality Assurance,Administrator,141990.17,1.3,117851.84,true
+EMP683,William,Perez,william.perez@enterprise.com,(743) 215-2757,""8717 Perez Street, City ST 13977"",1998-08-25,2023-10-22,Legal,Engineer,54155.93,4.4,61737.76,true
+EMP181,James,Lewis,james.lewis@corporation.net,(295) 567-2640,""2255 Lee Street, City ST 43151"",2003-08-25,2021-04-07,Administration,Specialist,47822.42,2.9,47344.20,true
+EMP803,John,Sanchez,john.sanchez@enterprise.com,(845) 238-3840,""6727 Lee Street, City ST 108258"",1966-08-25,2016-01-06,Procurement,Supervisor,49470.78,3.3,50954.90,true
+EMP563,Robert,Sanchez,robert.sanchez@business.org,(342) 825-3182,""9703 Jones Street, City ST 72372"",1974-08-25,2021-07-09,Administration,Engineer,144299.66,2.2,132755.69,true
+EMP800,Susan,Martinez,susan.martinez@enterprise.com,(658) 791-7184,""7793 Martinez Street, City ST 54678"",1989-08-25,2021-07-06,Administration,Manager,74517.15,1.5,63339.58,true
+EMP629,Susan,Sanchez,susan.sanchez@corporation.net,(266) 389-0001,""1187 Smith Street, City ST 69687"",1980-08-25,2020-12-03,Information Technology,Senior Developer,90817.40,2.4,85368.36,true
+EMP365,Daniel,Harris,daniel.harris@firm.co,(364) 734-7088,""9089 Williams Street, City ST 76777"",2000-08-25,2023-02-06,Sales,Technician,138253.32,2.2,127193.05,true
+EMP884,Jane,Robinson,jane.robinson@business.org,(403) 893-9670,""4190 Thomas Street, City ST 68293"",1970-08-25,2018-12-05,Sales,Representative,124210.62,4.2,139115.89,true
+EMP050,William,Wilson,william.wilson@enterprise.com,(498) 283-0513,""8737 Ramirez Street, City ST 31755"",1995-08-25,2018-02-13,Customer Service,Engineer,141175.19,4.0,155292.71,true
+EMP900,Barbara,Sanchez,barbara.sanchez@company.com,(831) 153-3007,""1193 Harris Street, City ST 93796"",1979-08-25,2021-07-04,Administration,Analyst,111833.92,2.8,109597.24,true
+EMP276,Helen,White,helen.white@corporation.net,(253) 291-2053,""4156 Clark Street, City ST 39255"",1983-08-25,2024-10-14,Administration,Administrator,79499.59,2.4,74729.61,true
+EMP681,Dorothy,Smith,dorothy.smith@company.com,(803) 415-5102,""1063 Moore Street, City ST 63610"",1974-08-25,2018-06-07,Sales,Senior Developer,63022.06,3.2,64282.50,true
+EMP466,James,Moore,james.moore@company.com,(297) 605-5072,""4219 Lopez Street, City ST 109598"",1994-08-25,2017-12-31,Operations,Director,51731.12,1.4,43454.14,true
+EMP380,Sarah,Williams,sarah.williams@business.org,(529) 959-6169,""57 Harris Street, City ST 63290"",1978-08-25,2021-08-17,Operations,Associate,141419.58,2.6,135762.80,true
+EMP176,Steven,Thomas,steven.thomas@business.org,(626) 617-6743,""837 Clark Street, City ST 28144"",1979-08-25,2024-08-28,Quality Assurance,Engineer,75160.19,3.9,81924.61,true
+EMP728,Sarah,Garcia,sarah.garcia@business.org,(545) 651-9430,""7284 Jackson Street, City ST 97149"",1987-08-25,2022-12-19,Administration,Technician,70473.54,2.4,66245.13,true
+EMP881,Robert,Anderson,robert.anderson@business.org,(505) 876-8019,""2970 Sanchez Street, City ST 49795"",1971-08-25,2023-07-07,Marketing,Manager,64019.46,2.8,62739.07,true
+EMP003,Linda,Hernandez,linda.hernandez@corporation.net,(970) 883-0589,""9523 Taylor Street, City ST 81433"",2003-08-25,2018-04-23,Customer Service,Assistant,52937.47,2.5,50290.60,true
+EMP772,Elizabeth,Wilson,elizabeth.wilson@firm.co,(833) 628-4262,""1310 Brown Street, City ST 103749"",1977-08-25,2017-10-31,Procurement,Administrator,113180.37,4.4,129025.62,true
+EMP620,Helen,Lopez,helen.lopez@corporation.net,(978) 273-3943,""4098 Lee Street, City ST 75262"",1971-08-25,2016-06-01,Sales,Assistant,59165.75,5.0,70998.90,true
+EMP069,David,Brown,david.brown@firm.co,(735) 569-4732,""4591 Lopez Street, City ST 60767"",1983-08-25,2023-02-21,Legal,Technician,122011.08,3.5,128111.63,true
+EMP079,Mark,Lopez,mark.lopez@enterprise.com,(596) 752-1016,""9984 Lewis Street, City ST 79971"",1981-08-25,2016-02-01,Legal,Manager,35334.90,4.5,40635.14,true
+EMP989,Linda,Rodriguez,linda.rodriguez@firm.co,(532) 566-9989,""1511 Williams Street, City ST 51352"",1972-08-25,2020-07-10,Administration,Manager,41786.80,3.7,44711.88,true
+EMP063,Robert,White,robert.white@firm.co,(695) 240-7198,""2687 Garcia Street, City ST 48607"",1992-08-25,2020-06-09,Quality Assurance,Supervisor,118601.24,1.5,100811.05,true
+EMP100,Elizabeth,Hernandez,elizabeth.hernandez@company.com,(937) 544-2951,""2069 Perez Street, City ST 66904"",1976-08-25,2017-09-19,Procurement,Specialist,111608.64,2.1,101563.86,true
+EMP016,Robert,Gonzalez,robert.gonzalez@firm.co,(808) 110-5957,""2222 Lee Street, City ST 20647"",1989-08-25,2017-05-07,Administration,Consultant,147478.97,3.3,151903.34,true
+EMP496,Emily,Davis,emily.davis@corporation.net,(840) 929-0475,""1759 Ramirez Street, City ST 38397"",1979-08-25,2023-04-01,Legal,Manager,113138.07,3.5,118794.97,true
+EMP510,Emily,Gonzalez,emily.gonzalez@company.com,(284) 758-7917,""1191 White Street, City ST 64639"",1983-08-25,2017-11-15,Customer Service,Assistant,88911.14,2.0,80020.03,false
+EMP531,Linda,Hernandez,linda.hernandez@corporation.net,(260) 521-9429,""265 Rodriguez Street, City ST 26814"",1964-08-25,2015-12-21,Finance,Associate,32120.79,1.4,26981.46,true
+EMP450,Mark,Sanchez,mark.sanchez@firm.co,(274) 179-2637,""3070 Lee Street, City ST 38940"",1987-08-25,2021-09-11,Marketing,Coordinator,143473.38,4.1,159255.45,true
+EMP139,Nancy,Martinez,nancy.martinez@corporation.net,(757) 734-1324,""3655 Lopez Street, City ST 98944"",1983-08-25,2025-06-21,Procurement,Supervisor,60743.93,4.7,71070.40,true
+EMP708,Emily,Ramirez,emily.ramirez@corporation.net,(616) 453-1996,""796 Lopez Street, City ST 41981"",1965-08-25,2018-11-24,Human Resources,Analyst,144628.29,1.1,117148.91,false
+EMP251,Jessica,Johnson,jessica.johnson@enterprise.com,(595) 521-9833,""9589 White Street, City ST 46925"",1998-08-25,2019-06-24,Legal,Analyst,136537.69,4.1,151556.84,true
+EMP318,Susan,Jones,susan.jones@business.org,(344) 362-6998,""7178 Rodriguez Street, City ST 66112"",1986-08-25,2019-10-22,Administration,Administrator,34398.37,3.1,34742.35,true
+EMP614,Donald,Lewis,donald.lewis@enterprise.com,(283) 182-1378,""3333 Jackson Street, City ST 109403"",2002-08-25,2024-02-16,Administration,Specialist,57666.81,2.0,51900.13,false

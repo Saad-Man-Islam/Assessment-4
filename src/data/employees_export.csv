@@ -1,0 +1,2 @@
+EmployeeID,FirstName,LastName,Email,Phone,Address,DateOfBirth,HireDate,Department,Position,BaseSalary,Performance,MonthlySalary,Active
+EMP001,Saad,Islam,saad@gmail.com,01771559896,"Tangail",1999-03-14,2025-08-25,Civil,CEO,20000.00,4.0,22000.00,true

@@ -1,0 +1,43 @@
+EmployeeID,FirstName,LastName,Email,Phone,Address,DateOfBirth,HireDate,Department,Position,BaseSalary,Performance,MonthlySalary,Active
+EMP001,Saadman,Islam,saad@gmail.com,01771559896,"Tangail",1999-03-14,2025-08-25,IT,Team Lead,20000.00,5.0,24000.00,true
+EMP002,Ayesha,Khan,ayesha.khan@example.com,8801712002200,""Chattogram, Bangladesh"",2000-08-25,2025-08-25,IT,Manager,18000.00,4.5,20700.00,true
+EMP003,Rahim,Ahmed,rahim.ahmed@example.com,8801713003300,""Sylhet, Bangladesh"",2000-08-25,2025-08-25,Finance,Accountant,12000.00,3.9,13080.00,true
+EMP004,Farhana,Akter,arhana.akter@example.com,8801714004400,""Rajshahi, Bangladesh"",2000-08-25,2025-08-25,HR,HR Officer,9500.00,3.5,9975.00,false
+EMP005,Tanvir,Hossain,tanvir.hossain@example.com,8801715005500,""Khulna, Bangladesh"",2000-08-25,2025-08-25,Marketing,Executive,11000.00,4.0,12100.00,false
+EMP393,Rafiqul,Khan,rafiqul.khan@robi.com.bd,+880 18 925 7505,""House 623, Road 43, Ramna, Rajshahi-7675"",1970-08-26,2016-10-22,Marketing,Coordinator,50101.25,2.3,46594.16,true
+EMP147,Ayesha,Sultana,ayesha.sultana@teletalk.com.bd,+880 16 139 3236,""House 497, Road 34, Old Dhaka, Sylhet-6517"",1997-08-26,2025-02-24,Textile & Garments,Consultant,70295.93,1.8,61860.42,true
+EMP985,Karim,Chakraborty,karim.chakraborty@robi.com.bd,+880 12 289 3855,""House 498, Road 46, Uttara, Barisal-6727"",1986-08-26,2022-02-25,Textile & Garments,Administrator,113708.61,2.4,106886.09,true
+EMP707,Parvin,Mondal,parvin.mondal@teletalk.com.bd,+880 11 215 2508,""House 535, Road 1, Ramna, Chittagong-10756"",1999-08-26,2015-12-19,Human Resources,Administrator,53146.49,4.4,60587.00,true
+EMP214,Hassan,Bibi,hassan.bibi@dhaka.edu.bd,+880 11 343 9604,""House 922, Road 22, Tejgaon, Narayanganj-6985"",1990-08-26,2022-01-22,Marketing,Administrator,126843.54,4.3,143333.20,true
+EMP200,Rehana,Sultana,rehana.sultana@banglalink.com.bd,+880 16 579 3756,""House 116, Road 7, Dhanmondi, Narayanganj-3237"",2001-08-26,2018-09-30,Administration,Administrator,49176.10,4.8,58027.80,false
+EMP665,Rahman,Hossain,rahman.hossain@banglalink.com.bd,+880 14 510 8548,""House 974, Road 3, Tejgaon, Khulna-1449"",1979-08-26,2017-11-08,Textile & Garments,Specialist,138078.01,3.8,149124.25,true
+EMP433,Abdul,Sultana,abdul.sultana@grameenphone.com,+880 18 802 0790,""House 977, Road 33, Badda, Narayanganj-4409"",1972-08-26,2021-01-01,Textile & Garments,Specialist,116943.30,4.4,133315.36,false
+EMP121,Nasreen,Hossain,nasreen.hossain@dhaka.edu.bd,+880 13 819 1068,""House 553, Road 46, Uttara, Rangpur-6449"",1973-08-26,2019-09-04,Operations,Engineer,96643.27,4.9,115005.49,true
+EMP268,Khatun,Roy,khatun.roy@robi.com.bd,+880 13 696 2227,""House 76, Road 8, Old Dhaka, Rajshahi-5299"",1988-08-26,2015-09-17,Textile & Garments,Administrator,68273.59,4.5,78514.63,true
+EMP709,Rashida,Banik,rashida.banik@teletalk.com.bd,+880 15 993 8220,""House 589, Road 37, Tejgaon, Rajshahi-6289"",1982-08-26,2023-07-29,Information Technology,Assistant,63387.69,2.1,57682.80,true
+EMP283,Aminul,Khatun,aminul.khatun@teletalk.com.bd,+880 19 991 4128,""House 118, Road 47, Badda, Sylhet-3271"",1999-08-26,2019-05-18,Customer Service,Senior Developer,119056.37,3.4,123818.62,true
+EMP880,Md,Molla,md.molla@banglalink.com.bd,+880 19 438 0493,""House 507, Road 39, Dhanmondi, Khulna-10040"",1993-08-26,2016-07-02,Agriculture,Supervisor,127097.69,1.2,104220.11,true
+EMP318,Arif,Chakraborty,arif.chakraborty@grameenphone.com,+880 13 680 1181,""House 795, Road 9, Uttara, Khulna-7079"",1964-08-26,2021-02-16,Quality Assurance,Director,146817.58,1.7,127731.29,true
+EMP007,Nasir,Mondal,nasir.mondal@dhaka.edu.bd,+880 11 383 8470,""House 914, Road 49, Uttara, Comilla-4682"",1978-08-26,2025-01-19,Human Resources,Associate,116384.26,2.9,115220.42,true
+EMP531,Fatima,Akter,fatima.akter@grameenphone.com,+880 12 513 6734,""House 480, Road 48, Gulshan, Khulna-3326"",1981-08-26,2019-12-16,Textile & Garments,Manager,76364.79,1.2,62619.13,true
+EMP990,Karim,Miah,karim.miah@teletalk.com.bd,+880 18 717 4641,""House 960, Road 26, Wari, Khulna-1608"",1966-08-26,2023-05-11,Quality Assurance,Associate,66587.44,4.8,78573.18,true
+EMP870,Rehana,Khan,rehana.khan@dhaka.edu.bd,+880 15 830 2033,""House 20, Road 31, Mohammadpur, Comilla-7820"",1971-08-26,2024-11-05,Marketing,Junior Developer,117348.60,2.9,116175.11,true
+EMP975,Rehana,Molla,rehana.molla@banglalink.com.bd,+880 13 996 1698,""House 899, Road 32, Banani, Khulna-8911"",1972-08-26,2023-10-05,Sales,Manager,59133.90,2.2,54403.19,true
+EMP669,Arif,Alam,arif.alam@teletalk.com.bd,+880 16 259 4471,""House 592, Road 18, Badda, Narayanganj-6693"",1982-08-26,2023-01-23,Marketing,Supervisor,72906.84,1.1,59054.54,true
+EMP444,Ruma,Islam,ruma.islam@teletalk.com.bd,+880 14 592 7079,""House 58, Road 25, Mohammadpur, Rajshahi-10578"",2000-08-26,2023-09-18,Customer Service,Manager,143544.50,2.7,139238.17,true
+EMP325,Akter,Khatun,akter.khatun@banglalink.com.bd,+880 17 548 3598,""House 605, Road 29, Ramna, Chittagong-7700"",2001-08-26,2017-02-25,Administration,Coordinator,132467.13,3.5,139090.49,true
+EMP897,Jahangir,Khatun,jahangir.khatun@teletalk.com.bd,+880 17 528 4873,""House 734, Road 33, Pallabi, Comilla-3203"",1980-08-26,2023-03-28,Operations,Technician,106567.76,3.1,107633.44,true
+EMP251,Ayesha,Uddin,ayesha.uddin@teletalk.com.bd,+880 15 738 6794,""House 756, Road 47, Old Dhaka, Sylhet-6315"",1998-08-26,2016-02-10,Agriculture,Senior Developer,117684.30,2.5,111800.09,true
+EMP843,Abdul,Dey,abdul.dey@robi.com.bd,+880 13 626 0194,""House 46, Road 45, Dhanmondi, Sylhet-5578"",1991-08-26,2018-10-11,Operations,Representative,134684.14,1.3,111787.84,true
+EMP129,Rafiqul,Begum,rafiqul.begum@banglalink.com.bd,+880 14 818 6839,""House 542, Road 16, Mirpur, Rajshahi-4336"",1977-08-26,2018-03-30,Information Technology,Specialist,67385.48,1.5,57277.66,true
+EMP233,Nasir,Talukder,nasir.talukder@banglalink.com.bd,+880 12 572 0971,""House 144, Road 47, Pallabi, Chittagong-1580"",1983-08-26,2021-07-15,Information Technology,Assistant,99946.25,4.3,112939.26,true
+EMP716,Jesmin,Roy,jesmin.roy@dhaka.edu.bd,+880 11 477 6528,""House 205, Road 13, Old Dhaka, Mymensingh-4300"",2000-08-26,2022-06-18,Research & Development,Representative,142280.25,4.5,163622.29,true
+EMP323,Karim,Chowdhury,karim.chowdhury@teletalk.com.bd,+880 13 358 4938,""House 848, Road 1, Dhanmondi, Chittagong-2122"",1997-08-26,2023-11-04,Sales,Coordinator,131677.95,2.4,123777.27,false
+EMP059,Ruma,Sheikh,ruma.sheikh@dhaka.edu.bd,+880 18 662 6758,""House 54, Road 13, Mohammadpur, Narayanganj-7574"",1971-08-26,2020-12-10,Operations,Associate,78898.24,1.4,66274.52,true
+EMP263,Jahangir,Alam,jahangir.alam@banglalink.com.bd,+880 19 717 2292,""House 497, Road 11, Mirpur, Narayanganj-6295"",1998-08-26,2016-11-30,Administration,Representative,120817.63,4.6,140148.45,true
+EMP734,Rokeya,Hassan,rokeya.hassan@grameenphone.com,+880 18 727 4974,""House 694, Road 40, Old Dhaka, Sylhet-6624"",1971-08-26,2016-05-15,Information Technology,Engineer,138719.71,4.2,155366.08,true
+EMP596,Jahangir,Paul,jahangir.paul@robi.com.bd,+880 17 393 6640,""House 916, Road 24, Uttara, Comilla-6557"",1966-08-26,2017-02-28,Human Resources,Consultant,101798.62,1.4,85510.84,true
+EMP156,Fatima,Khatun,fatima.khatun@dhaka.edu.bd,+880 15 991 4404,""House 318, Road 49, Dhanmondi, Rangpur-7464"",1999-08-26,2017-02-18,Customer Service,Junior Developer,77128.66,1.3,64016.79,true
+EMP310,Md,Bibi,md.bibi@banglalink.com.bd,+880 15 585 5807,""House 631, Road 30, Badda, Dhaka-4791"",2002-08-26,2019-09-26,Textile & Garments,Analyst,147637.24,1.7,128444.40,true
+EMP988,Jesmin,Saha,jesmin.saha@teletalk.com.bd,+880 18 220 5649,""House 791, Road 32, Mohammadpur, Rajshahi-6477"",1987-08-26,2024-10-25,Customer Service,Director,96398.12,2.6,92542.20,true
+EMP269,Kamrul,Barua,kamrul.barua@dhaka.edu.bd,+880 11 453 8240,""House 910, Road 6, Badda, Sylhet-7908"",1971-08-26,2024-12-07,Research & Development,Associate,115552.40,3.3,119018.97,true

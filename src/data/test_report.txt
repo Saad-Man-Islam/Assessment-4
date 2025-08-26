@@ -1,0 +1,75 @@
+====================================================================================================
+EMPLOYEE MANAGEMENT SYSTEM - DETAILED REPORT
+Generated on: August 26, 2025
+Total Employees: 42
+====================================================================================================
+
+SUMMARY STATISTICS:
+Active Employees: 37 (88.1%)
+Average Monthly Salary: $91692.63
+Average Performance Rating: 3.1/5.0
+
+DEPARTMENT BREAKDOWN:
+Textile & Garments  : 7 employees
+Marketing           : 5 employees
+Customer Service    : 4 employees
+Operations          : 4 employees
+Information Technology: 4 employees
+Administration      : 3 employees
+Human Resources     : 3 employees
+Research & Development: 2 employees
+IT                  : 2 employees
+Sales               : 2 employees
+Agriculture         : 2 employees
+Quality Assurance   : 2 employees
+Finance             : 1 employees
+HR                  : 1 employees
+
+DETAILED EMPLOYEE LIST:
+----------------------------------------------------------------------------------------------------
+ID         First Name      Last Name       Department           Position        Salary       Performance Status
+----------------------------------------------------------------------------------------------------
+EMP001     Saadman         Islam           IT                   Team Lead       $24000.00   Excellent  Active
+EMP002     Ayesha          Khan            IT                   Manager         $20700.00   Excellent  Active
+EMP003     Rahim           Ahmed           Finance              Accountant      $13080.00   Good       Active
+EMP004     Farhana         Akter           HR                   HR Officer      $9975.00    Good       Inactive
+EMP005     Tanvir          Hossain         Marketing            Executive       $12100.00   Good       Inactive
+EMP393     Rafiqul         Khan            Marketing            Coordinator     $46594.16   Below Average Active
+EMP147     Ayesha          Sultana         Textile & Garments   Consultant      $61860.42   Below Average Active
+EMP985     Karim           Chakraborty     Textile & Garments   Administrator   $106886.09  Below Average Active
+EMP707     Parvin          Mondal          Human Resources      Administrator   $60587.00   Good       Active
+EMP214     Hassan          Bibi            Marketing            Administrator   $143333.20  Good       Active
+EMP200     Rehana          Sultana         Administration       Administrator   $58027.80   Excellent  Inactive
+EMP665     Rahman          Hossain         Textile & Garments   Specialist      $149124.25  Good       Active
+EMP433     Abdul           Sultana         Textile & Garments   Specialist      $133315.36  Good       Inactive
+EMP121     Nasreen         Hossain         Operations           Engineer        $115005.49  Excellent  Active
+EMP268     Khatun          Roy             Textile & Garments   Administrator   $78514.63   Excellent  Active
+EMP709     Rashida         Banik           Information Technology Assistant       $57682.80   Below Average Active
+EMP283     Aminul          Khatun          Customer Service     Senior Developer $123818.62  Average    Active
+EMP880     Md              Molla           Agriculture          Supervisor      $104220.11  Poor       Active
+EMP318     Arif            Chakraborty     Quality Assurance    Director        $127731.29  Below Average Active
+EMP007     Nasir           Mondal          Human Resources      Associate       $115220.42  Average    Active
+EMP531     Fatima          Akter           Textile & Garments   Manager         $62619.13   Poor       Active
+EMP990     Karim           Miah            Quality Assurance    Associate       $78573.18   Excellent  Active
+EMP870     Rehana          Khan            Marketing            Junior Developer $116175.11  Average    Active
+EMP975     Rehana          Molla           Sales                Manager         $54403.19   Below Average Active
+EMP669     Arif            Alam            Marketing            Supervisor      $59054.54   Poor       Active
+EMP444     Ruma            Islam           Customer Service     Manager         $139238.17  Average    Active
+EMP325     Akter           Khatun          Administration       Coordinator     $139090.49  Good       Active
+EMP897     Jahangir        Khatun          Operations           Technician      $107633.44  Average    Active
+EMP251     Ayesha          Uddin           Agriculture          Senior Developer $111800.09  Average    Active
+EMP843     Abdul           Dey             Operations           Representative  $111787.84  Poor       Active
+EMP129     Rafiqul         Begum           Information Technology Specialist      $57277.66   Below Average Active
+EMP233     Nasir           Talukder        Information Technology Assistant       $112939.26  Good       Active
+EMP716     Jesmin          Roy             Research & Development Representative  $163622.29  Excellent  Active
+EMP323     Karim           Chowdhury       Sales                Coordinator     $123777.27  Below Average Inactive
+EMP059     Ruma            Sheikh          Operations           Associate       $66274.52   Poor       Active
+EMP263     Jahangir        Alam            Administration       Representative  $140148.45  Excellent  Active
+EMP734     Rokeya          Hassan          Information Technology Engineer        $155366.08  Good       Active
+EMP596     Jahangir        Paul            Human Resources      Consultant      $85510.84   Poor       Active
+EMP156     Fatima          Khatun          Customer Service     Junior Developer $64016.79   Poor       Active
+EMP310     Md              Bibi            Textile & Garments   Analyst         $128444.40  Below Average Active
+EMP988     Jesmin          Saha            Customer Service     Director        $92542.20   Average    Active
+EMP269     Kamrul          Barua           Research & Development Associate       $119018.97  Average    Active
+----------------------------------------------------------------------------------------------------
+End of Report

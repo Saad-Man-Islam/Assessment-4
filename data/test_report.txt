@@ -1,0 +1,139 @@
+====================================================================================================
+EMPLOYEE MANAGEMENT SYSTEM - DETAILED REPORT
+Generated on: August 25, 2025
+Total Employees: 108
+====================================================================================================
+
+SUMMARY STATISTICS:
+Active Employees: 98 (90.7%)
+Average Monthly Salary: $86500.82
+Average Performance Rating: 3.0/5.0
+
+DEPARTMENT BREAKDOWN:
+Administration      : 16 employees
+Legal               : 14 employees
+Customer Service    : 10 employees
+Operations          : 10 employees
+Information Technology: 10 employees
+Sales               : 9 employees
+Quality Assurance   : 9 employees
+Human Resources     : 9 employees
+Procurement         : 8 employees
+Marketing           : 6 employees
+Finance             : 4 employees
+Research & Development: 3 employees
+
+DETAILED EMPLOYEE LIST:
+----------------------------------------------------------------------------------------------------
+ID         First Name      Last Name       Department           Position        Salary       Performance Status
+----------------------------------------------------------------------------------------------------
+EMP264     Andrew          Williams        Operations           Consultant      $83948.60   Below Average Active
+EMP242     Anthony         Hernandez       Operations           Representative  $42933.31   Average    Active
+EMP122     Christopher     Wilson          Operations           Analyst         $91910.59   Below Average Active
+EMP154     Christopher     Sanchez         Legal                Consultant      $33708.31   Average    Inactive
+EMP363     Christopher     Hernandez       Legal                Manager         $63646.24   Average    Active
+EMP844     David           Johnson         Procurement          Consultant      $103665.01  Good       Active
+EMP640     Donald          Moore           Finance              Consultant      $85882.90   Below Average Active
+EMP321     Dorothy         Rodriguez       Marketing            Technician      $59961.22   Below Average Active
+EMP536     Dorothy         Gonzalez        Legal                Senior Developer $118213.51  Average    Active
+EMP882     Dorothy         Robinson        Human Resources      Associate       $49134.31   Below Average Active
+EMP480     Elizabeth       Martin          Human Resources      Senior Developer $74007.15   Below Average Active
+EMP434     Emily           White           Procurement          Specialist      $69522.54   Below Average Inactive
+EMP621     Helen           Brown           Human Resources      Senior Developer $127473.16  Average    Active
+EMP846     James           White           Information Technology Consultant      $72463.80   Below Average Active
+EMP435     Jane            White           Sales                Junior Developer $52649.64   Average    Active
+EMP091     Jessica         Jones           Marketing            Director        $105680.24  Average    Active
+EMP115     Jessica         Smith           Administration       Supervisor      $92639.50   Poor       Active
+EMP331     Jessica         Sanchez         Administration       Director        $107359.63  Excellent  Active
+EMP461     John            Martinez        Procurement          Analyst         $130689.05  Below Average Active
+EMP293     Linda           Ramirez         Information Technology Senior Developer $54068.20   Below Average Active
+EMP332     Linda           Anderson        Human Resources      Consultant      $90216.54   Good       Active
+EMP277     Lisa            Clark           Legal                Specialist      $145632.19  Good       Inactive
+EMP535     Lisa            Martin          Research & Development Consultant      $122821.15  Good       Active
+EMP633     Lisa            White           Information Technology Supervisor      $106642.34  Good       Active
+EMP119     Maria           Robinson        Quality Assurance    Representative  $38604.05   Good       Active
+EMP418     Maria           Davis           Research & Development Assistant       $108514.52  Good       Active
+EMP460     Maria           Clark           Legal                Coordinator     $45258.61   Good       Active
+EMP522     Maria           Moore           Quality Assurance    Supervisor      $103729.15  Good       Active
+EMP558     Maria           Taylor          Information Technology Supervisor      $92937.64   Good       Active
+EMP597     Maria           Rodriguez       Human Resources      Manager         $87650.41   Excellent  Active
+EMP957     Mark            Robinson        Information Technology Representative  $115085.27  Good       Active
+EMP082     Matthew         Hernandez       Human Resources      Assistant       $72065.85   Average    Inactive
+EMP617     Matthew         Lewis           Information Technology Assistant       $46944.28   Average    Active
+EMP776     Matthew         Gonzalez        Operations           Associate       $59669.05   Good       Active
+EMP402     Nancy           Thomas          Sales                Consultant      $61827.85   Average    Active
+EMP486     Patricia        Martinez        Quality Assurance    Coordinator     $111366.98  Below Average Active
+EMP607     Paul            Lee             Information Technology Director        $40899.23   Below Average Active
+EMP735     Paul            Jones           Operations           Assistant       $81701.71   Below Average Active
+EMP797     Paul            Sanchez         Customer Service     Engineer        $52662.57   Good       Active
+EMP631     Sadib           Wilson          Quality Assurance    Coordinator     $84140.22   Good       Active
+EMP220     Sarah           White           Customer Service     Specialist      $80074.41   Average    Active
+EMP491     Sarah           Perez           Legal                Specialist      $125935.36  Below Average Active
+EMP135     Steven          Thomas          Procurement          Coordinator     $44349.32   Excellent  Inactive
+EMP637     Steven          Clark           Administration       Associate       $149535.52  Average    Active
+EMP965     Steven          Taylor          Human Resources      Specialist      $141731.95  Average    Active
+EMP273     Susan           Wilson          Information Technology Administrator   $34063.35   Average    Active
+EMP701     Susan           Harris          Legal                Associate       $129434.33  Good       Active
+EMP936     Susan           Lopez           Legal                Associate       $33392.12   Below Average Active
+EMP410     William         Lopez           Operations           Representative  $30510.18   Average    Active
+EMP667     William         Williams        Research & Development Assistant       $140156.95  Good       Active
+EMP963     William         Moore           Administration       Junior Developer $48558.94   Below Average Active
+EMP896     Emily           Brown           Marketing            Specialist      $85390.16   Excellent  Active
+EMP968     Paul            Hernandez       Administration       Manager         $140865.98  Good       Active
+EMP551     Matthew         Thomas          Customer Service     Junior Developer $111133.34  Below Average Active
+EMP052     Daniel          Hernandez       Sales                Supervisor      $57599.59   Good       Inactive
+EMP317     Linda           Williams        Customer Service     Specialist      $54812.13   Good       Active
+EMP967     Emily           Lee             Finance              Manager         $95121.48   Good       Active
+EMP227     David           Williams        Human Resources      Analyst         $42582.72   Below Average Active
+EMP745     Maria           Robinson        Customer Service     Coordinator     $159293.68  Excellent  Active
+EMP915     Sarah           Miller          Quality Assurance    Specialist      $56497.92   Average    Active
+EMP596     Elizabeth       Martinez        Finance              Engineer        $58867.80   Average    Active
+EMP061     Emily           Robinson        Marketing            Technician      $35902.39   Below Average Inactive
+EMP314     Sarah           Rodriguez       Sales                Technician      $29766.14   Average    Active
+EMP290     Susan           Jackson         Customer Service     Assistant       $126882.81  Below Average Active
+EMP369     Jennifer        Miller          Quality Assurance    Administrator   $131261.38  Average    Active
+EMP821     Helen           Lewis           Operations           Senior Developer $64001.78   Good       Active
+EMP930     Helen           Ramirez         Customer Service     Administrator   $114728.25  Below Average Active
+EMP316     Matthew         Martin          Operations           Engineer        $110841.77  Excellent  Active
+EMP150     Christopher     Rodriguez       Administration       Administrator   $72228.99   Good       Active
+EMP873     William         Smith           Information Technology Manager         $114718.24  Below Average Active
+EMP183     Jennifer        Brown           Legal                Manager         $110081.48  Below Average Active
+EMP112     Donald          Martinez        Sales                Junior Developer $74629.93   Good       Active
+EMP258     James           Moore           Quality Assurance    Administrator   $117851.84  Poor       Active
+EMP683     William         Perez           Legal                Engineer        $61737.76   Good       Active
+EMP181     James           Lewis           Administration       Specialist      $47344.20   Average    Active
+EMP803     John            Sanchez         Procurement          Supervisor      $50954.90   Average    Active
+EMP563     Robert          Sanchez         Administration       Engineer        $132755.69  Below Average Active
+EMP800     Susan           Martinez        Administration       Manager         $63339.58   Below Average Active
+EMP629     Susan           Sanchez         Information Technology Senior Developer $85368.36   Below Average Active
+EMP365     Daniel          Harris          Sales                Technician      $127193.05  Below Average Active
+EMP884     Jane            Robinson        Sales                Representative  $139115.89  Good       Active
+EMP050     William         Wilson          Customer Service     Engineer        $155292.71  Good       Active
+EMP900     Barbara         Sanchez         Administration       Analyst         $109597.24  Average    Active
+EMP276     Helen           White           Administration       Administrator   $74729.61   Below Average Active
+EMP681     Dorothy         Smith           Sales                Senior Developer $64282.50   Average    Active
+EMP466     James           Moore           Operations           Director        $43454.14   Poor       Active
+EMP380     Sarah           Williams        Operations           Associate       $135762.80  Average    Active
+EMP176     Steven          Thomas          Quality Assurance    Engineer        $81924.61   Good       Active
+EMP728     Sarah           Garcia          Administration       Technician      $66245.13   Below Average Active
+EMP881     Robert          Anderson        Marketing            Manager         $62739.07   Average    Active
+EMP003     Linda           Hernandez       Customer Service     Assistant       $50290.60   Average    Active
+EMP772     Elizabeth       Wilson          Procurement          Administrator   $129025.62  Good       Active
+EMP620     Helen           Lopez           Sales                Assistant       $70998.90   Excellent  Active
+EMP069     David           Brown           Legal                Technician      $128111.63  Good       Active
+EMP079     Mark            Lopez           Legal                Manager         $40635.14   Excellent  Active
+EMP989     Linda           Rodriguez       Administration       Manager         $44711.88   Good       Active
+EMP063     Robert          White           Quality Assurance    Supervisor      $100811.05  Below Average Active
+EMP100     Elizabeth       Hernandez       Procurement          Specialist      $101563.86  Below Average Active
+EMP016     Robert          Gonzalez        Administration       Consultant      $151903.34  Average    Active
+EMP496     Emily           Davis           Legal                Manager         $118794.97  Good       Active
+EMP510     Emily           Gonzalez        Customer Service     Assistant       $80020.03   Below Average Inactive
+EMP531     Linda           Hernandez       Finance              Associate       $26981.46   Poor       Active
+EMP450     Mark            Sanchez         Marketing            Coordinator     $159255.45  Good       Active
+EMP139     Nancy           Martinez        Procurement          Supervisor      $71070.40   Excellent  Active
+EMP708     Emily           Ramirez         Human Resources      Analyst         $117148.91  Poor       Inactive
+EMP251     Jessica         Johnson         Legal                Analyst         $151556.84  Good       Active
+EMP318     Susan           Jones           Administration       Administrator   $34742.35   Average    Active
+EMP614     Donald          Lewis           Administration       Specialist      $51900.13   Below Average Inactive
+----------------------------------------------------------------------------------------------------
+End of Report

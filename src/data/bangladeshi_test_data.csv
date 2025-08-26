@@ -1,0 +1,21 @@
+employeeId,firstName,lastName,email,phoneNumber,address,dateOfBirth,hireDate,department,position,baseSalary,currentMonthPerformance,currentMonthlySalary,isActive
+"EMP154","Shireen","Miah","shireen.miah@banglalink.com.bd","+880 18 783 5279","House 874, Road 27, Banani, Rajshahi-10810",2002-08-26,2023-07-18,"Administration","Coordinator",149837.75,4.1,166319.90,true
+"EMP230","Jahangir","Uddin","jahangir.uddin@grameenphone.com","+880 18 367 9296","House 905, Road 4, Badda, Dhaka-7841",1980-08-26,2018-11-13,"Administration","Manager",144741.36,3.8,156320.67,true
+"EMP045","Hassan","Sheikh","hassan.sheikh@dhaka.edu.bd","+880 16 816 5175","House 348, Road 14, Gulshan, Rangpur-7125",1986-08-26,2022-10-20,"Quality Assurance","Manager",65518.34,1.8,57656.14,true
+"EMP830","Masud","Ali","masud.ali@banglalink.com.bd","+880 12 972 1244","House 264, Road 21, Wari, Khulna-10469",2000-08-26,2018-04-30,"Human Resources","Assistant",136780.90,4.6,158665.84,true
+"EMP680","Karim","Alam","karim.alam@banglalink.com.bd","+880 12 378 7042","House 279, Road 10, Old Dhaka, Sylhet-1269",1973-08-26,2020-10-08,"Operations","Coordinator",99208.70,1.4,83335.31,false
+"EMP459","Begum","Paul","begum.paul@grameenphone.com","+880 12 443 7700","House 943, Road 5, Old Dhaka, Comilla-5741",1999-08-26,2019-11-15,"Sales","Analyst",66286.38,3.6,70263.56,true
+"EMP482","Mohammed","Paul","mohammed.paul@banglalink.com.bd","+880 16 992 7497","House 236, Road 22, Ramna, Barisal-2141",1983-08-26,2016-01-01,"Marketing","Specialist",74335.57,4.1,82512.48,true
+"EMP131","Nasir","Chakraborty","nasir.chakraborty@dhaka.edu.bd","+880 15 614 0717","House 874, Road 30, Mirpur, Mymensingh-4247",1977-08-26,2023-03-11,"Finance","Assistant",62010.69,1.1,50228.66,false
+"EMP800","Rafiqul","Sheikh","rafiqul.sheikh@teletalk.com.bd","+880 19 827 8339","House 981, Road 13, Tejgaon, Comilla-7068",1999-08-26,2023-07-02,"Agriculture","Senior Developer",137281.54,3.0,137281.54,true
+"EMP361","Ruma","Paul","ruma.paul@grameenphone.com","+880 19 183 6613","House 51, Road 46, Mirpur, Mymensingh-3213",2000-08-26,2022-11-03,"Research & Development","Senior Developer",88683.30,4.9,105533.13,true
+"EMP442","Masud","Paul","masud.paul@dhaka.edu.bd","+880 15 152 5294","House 857, Road 40, Banani, Chittagong-7869",2001-08-26,2019-04-08,"Agriculture","Coordinator",148840.83,1.2,122049.48,true
+"EMP036","Mohammed","Barua","mohammed.barua@robi.com.bd","+880 17 552 2893","House 440, Road 1, Ramna, Rajshahi-8563",1981-08-26,2023-01-07,"Administration","Administrator",114054.32,4.4,130021.92,true
+"EMP345","Ayesha","Chakraborty","ayesha.chakraborty@dhaka.edu.bd","+880 17 306 3633","House 981, Road 21, Mohammadpur, Khulna-1600",1979-08-26,2023-03-28,"Quality Assurance","Specialist",144460.35,4.4,164684.80,false
+"EMP347","Nasreen","Roy","nasreen.roy@grameenphone.com","+880 16 347 2041","House 421, Road 34, Mirpur, Rangpur-6999",1969-08-26,2022-06-02,"Textile & Garments","Assistant",60945.02,2.6,58507.22,true
+"EMP906","Salma","Barua","salma.barua@grameenphone.com","+880 15 212 3369","House 705, Road 47, Dhanmondi, Comilla-4069",1973-08-26,2023-07-24,"Agriculture","Analyst",39279.23,2.9,38886.44,true
+"EMP142","Rashida","Akter","rashida.akter@robi.com.bd","+880 12 514 8140","House 826, Road 33, Dhanmondi, Rangpur-10513",1998-08-26,2015-12-07,"Human Resources","Manager",37816.47,2.7,36681.98,true
+"EMP102","Rahman","Sarkar","rahman.sarkar@teletalk.com.bd","+880 11 609 8438","House 979, Road 12, Tejgaon, Khulna-5239",1967-08-26,2017-09-14,"Agriculture","Senior Developer",51543.32,1.6,44327.26,true
+"EMP915","Begum","Islam","begum.islam@robi.com.bd","+880 11 464 0331","House 242, Road 22, Mohammadpur, Dhaka-5454",1967-08-26,2018-01-14,"Research & Development","Administrator",136539.55,4.3,154289.69,true
+"EMP771","Rokeya","Mondal","rokeya.mondal@dhaka.edu.bd","+880 12 189 1209","House 446, Road 23, Mohammadpur, Rajshahi-6448",1964-08-26,2021-02-08,"Human Resources","Manager",64335.60,3.8,69482.45,true
+"EMP378","Rehana","Hassan","rehana.hassan@robi.com.bd","+880 15 863 3892","House 202, Road 4, Mirpur, Sylhet-4090",1997-08-26,2023-02-09,"Human Resources","Specialist",137894.51,1.3,114452.44,true
